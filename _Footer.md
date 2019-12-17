@@ -1,1 +1,1 @@
-footer
+webpack-box 👍
