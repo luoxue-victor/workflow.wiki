@@ -1,3 +1,3 @@
-找了一些相关 webpack 的文章，后面会陆续增加，如果您有好的文章也可以 issue 提给我
+总结一些好的文章在这里
 
-https://mp.weixin.qq.com/s/93bVKea_mrRWkPYNmNFtJA
+[手把手教你用 Github Actions 部署前端项目](https://mp.weixin.qq.com/s/93bVKea_mrRWkPYNmNFtJA)
